@@ -1,0 +1,10 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup><OutputType>Exe</OutputType></PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../Server/Server.csproj" />
+    <ProjectReference Include="../Client/Client.csproj" />
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
+    <None Include="Vectors.json" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="ModeVectors.json" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>

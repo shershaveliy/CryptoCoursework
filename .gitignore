@@ -1,0 +1,12 @@
+**/bin/
+**/obj/
+.vs/
+Data/
+*.tmp
+*.user
+
+CHECKS.txt
+test.txt
+
+*.cmd
+

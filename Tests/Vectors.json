@@ -1,0 +1,434 @@
+[
+  {
+    "Algorithm": "Camellia",
+    "Key": "00000000000000000000000000000000",
+    "Plaintext": "00000000000000000000000000000000",
+    "Ciphertext": "3d028025b156327c17f762c1f2cbca71"
+  },
+  {
+    "Algorithm": "Camellia",
+    "Key": "f9ea70269d7d22999a2dfb1ced859b3c",
+    "Plaintext": "e44e4bd1e450a131ade5a2367756aacc",
+    "Ciphertext": "ee8d5a607c29025033c01a37c77c2c63"
+  },
+  {
+    "Algorithm": "Camellia",
+    "Key": "d5eae2cebb5757592974bd13217c61f5",
+    "Plaintext": "c1efc2d7f52192af0c5e8eef8cb8a6ff",
+    "Ciphertext": "6684d49f425f7d15107c1e540e8535ca"
+  },
+  {
+    "Algorithm": "Camellia",
+    "Key": "2552064b8c0ec40bf9a1fca84180d49c",
+    "Plaintext": "fa51e03f4808c5bfa92259f7a611ff61",
+    "Ciphertext": "dc60eda35c4ef515112d167b7cce8dcd"
+  },
+  {
+    "Algorithm": "Camellia",
+    "Key": "4d088c7096aea90fa7b8faab29fef9ec",
+    "Plaintext": "412fe63dc6e6501bff8121b83b4bd78e",
+    "Ciphertext": "8e03c97c7b7ddff0e6752149f3763d96"
+  },
+  {
+    "Algorithm": "Camellia",
+    "Key": "4f2c2ef642c505fbb4d96c50a812d2f6",
+    "Plaintext": "57394462866b142250d283569f7e55ae",
+    "Ciphertext": "5d13349cea8e0f86beed5f628735904b"
+  },
+  {
+    "Algorithm": "Camellia",
+    "Key": "f837401b2bd77bcf3ffcef42dada8831",
+    "Plaintext": "c306e3d4a9276ddc7b313c068b345fa6",
+    "Ciphertext": "4a42677c70dcac593129589aaca03053"
+  },
+  {
+    "Algorithm": "Camellia",
+    "Key": "97774fe4287be679e27df39b070f35c9",
+    "Plaintext": "018a06b92a8838267cf04af2335fc3c8",
+    "Ciphertext": "86edbf1285315ba21a5038ab64f38ee5"
+  },
+  {
+    "Algorithm": "Camellia",
+    "Key": "a8ddfb39393162d4fb8636631d5bf149",
+    "Plaintext": "bb4969771d3e560daa4f5e8875fb9cda",
+    "Ciphertext": "45d9fdd5fefbf997e49bba9f8cd68fc0"
+  },
+  {
+    "Algorithm": "Camellia",
+    "Key": "7a2780db42d8691538b3d9d909002a0d",
+    "Plaintext": "54f392e9f4e18508cf2e6109a2f55de1",
+    "Ciphertext": "dcd79a00fb78df565c8d631f069e78fb"
+  },
+  {
+    "Algorithm": "Camellia",
+    "Key": "c396b2ef2a6aedfdfe0d45976bf8b387",
+    "Plaintext": "25c085f57cc567dbf99682adb4781487",
+    "Ciphertext": "629fed0b6b8293e46eed104ab29e7fee"
+  },
+  {
+    "Algorithm": "Camellia",
+    "Key": "114c90dbe068fb2673a1e37c77f132a4",
+    "Plaintext": "e1d2cce337c124bfdcc9388ec5326840",
+    "Ciphertext": "3492dc55aaa5fe8acff97f445cded3a7"
+  },
+  {
+    "Algorithm": "Camellia",
+    "Key": "000000000000000000000000000000000000000000000000",
+    "Plaintext": "00000000000000000000000000000000",
+    "Ciphertext": "56e1e129ca5c02c7f9ac6afdef86adc3"
+  },
+  {
+    "Algorithm": "Camellia",
+    "Key": "f4dead27808464660d2c41be9125c6baa60f08bc23bfe90c",
+    "Plaintext": "90309a6c3be0eb3f6e3059238a884f5c",
+    "Ciphertext": "4f1bcad5ad515a1362c751d43399961b"
+  },
+  {
+    "Algorithm": "Camellia",
+    "Key": "fa0fc985f40d69637091f1e6f016e4b4ca6e4daaf1b16fd8",
+    "Plaintext": "1d4190b0f1f0a16447b475e0a2d03fa0",
+    "Ciphertext": "a4e3b936cd1c7c234baae633a79774a0"
+  },
+  {
+    "Algorithm": "Camellia",
+    "Key": "8539e9aaf3cdc1e6133e3fbe4ba90a6865bac69253fe08b4",
+    "Plaintext": "7ef316d6b339d51cdacd39e0117ff3f7",
+    "Ciphertext": "d08dab539058b09ef12dae449ddf8196"
+  },
+  {
+    "Algorithm": "Camellia",
+    "Key": "5d149b35f490fe7058e0d9395ed8e57c249503d5c8223e7b",
+    "Plaintext": "ef8ec9257f50bd8bfae00522e4b35dc8",
+    "Ciphertext": "d742be053d7ddc2df28eb92cf8c80f0b"
+  },
+  {
+    "Algorithm": "Camellia",
+    "Key": "cf503f191036c5cb3fa5f2c024493e8e83050fe24defa643",
+    "Plaintext": "d8f5187a667123588a8be72c3be4f3fa",
+    "Ciphertext": "1b243f263c16c2a9b6641a99d12dc067"
+  },
+  {
+    "Algorithm": "Camellia",
+    "Key": "cbc472fee8573ccafe7e7c51ba332d82d50160082521e906",
+    "Plaintext": "2961c5340d7b4ad8faadf81b978971b7",
+    "Ciphertext": "519bea747be54a21f12a0d38475f2720"
+  },
+  {
+    "Algorithm": "Camellia",
+    "Key": "e0ac0dde854f5bffe5c736bca017866187fe380fbe89cdfa",
+    "Plaintext": "d2c79d187a1e89e7cc6a9db93e2135f5",
+    "Ciphertext": "5eed34609a333704cc590f65e5eaa1a5"
+  },
+  {
+    "Algorithm": "Camellia",
+    "Key": "04f375c9f55ca66957138334e292e62dc2e3328c1aed70cf",
+    "Plaintext": "6cded81574fbb1aa2204037a80684f2c",
+    "Ciphertext": "19a2da8d50ed6a0973d8dbb7e4c80593"
+  },
+  {
+    "Algorithm": "Camellia",
+    "Key": "c0d7076387f0a6e01399794b88127be82bf76875bf884507",
+    "Plaintext": "98f0581df4db6f221f8f886b31d64f09",
+    "Ciphertext": "5f14afbd5266b3dc7cad52ff9a115d0d"
+  },
+  {
+    "Algorithm": "Camellia",
+    "Key": "69d5a13ee777fcb0626e270690b094a96e4033dfdbb75511",
+    "Plaintext": "4310303f3e6c92de02280c2e8d80ef1a",
+    "Ciphertext": "ea61c0915f85abc805008014f6e21bec"
+  },
+  {
+    "Algorithm": "Camellia",
+    "Key": "91b96a951f3328681a1368cac8b1768a213e84199fc6f692",
+    "Plaintext": "e504d526beafb913d9f2577ed42d9585",
+    "Ciphertext": "c79f6d5265bab0b163248582578a006f"
+  },
+  {
+    "Algorithm": "Camellia",
+    "Key": "0000000000000000000000000000000000000000000000000000000000000000",
+    "Plaintext": "00000000000000000000000000000000",
+    "Ciphertext": "396154111adefc500cf6e5c99038bc17"
+  },
+  {
+    "Algorithm": "Camellia",
+    "Key": "82abf6097200f61415d850a4a53f628b28c24f450b241653c4b383b310d8266e",
+    "Plaintext": "b422e65d72d65856b7bf3b030024fa9f",
+    "Ciphertext": "d8c5592ab673831f10d95e2e7e36ea38"
+  },
+  {
+    "Algorithm": "Camellia",
+    "Key": "6cadc8e5319540ed35e3d2dd94c9dea143bfcd9441f6d9b1f2b6ee7262edccce",
+    "Plaintext": "6690fe2269e4e6ca22c06188ebc9bc86",
+    "Ciphertext": "8336afff922bc4c4fbb4c7f2be1b345d"
+  },
+  {
+    "Algorithm": "Camellia",
+    "Key": "1489eb5b7338be4ca1bae0efae8bef294c4a8b6c5b2a3cee207635c95c5887c0",
+    "Plaintext": "a21eea88a188f182c57c720daa6686dd",
+    "Ciphertext": "fdca1ae5c45244e6c092bb905dc06648"
+  },
+  {
+    "Algorithm": "Camellia",
+    "Key": "0b18cb4fe00aa572184d3aca2cfe94bfb65be4861b0f4c08546cb5ab2cfa3f1e",
+    "Plaintext": "c64e7b8d4209e288cdea419a8ef0f826",
+    "Ciphertext": "20eb400f88b4d6cc29990620c8302fb4"
+  },
+  {
+    "Algorithm": "Camellia",
+    "Key": "a00a68686e53adeb5fc6715058f25439f9ec4288e80ac4ccee3fce1c3f52cb40",
+    "Plaintext": "1ee5f79363068e971482ef1d221702ef",
+    "Ciphertext": "bca78269169b1a9bddccb750a1a302d4"
+  },
+  {
+    "Algorithm": "Camellia",
+    "Key": "046d19ca55f3bfeea5029f716b954b05fdbf823c2112e04f486536d2748abffe",
+    "Plaintext": "475411efb6f27dc4c37554cad58ef4d6",
+    "Ciphertext": "640fd3e7ecb002ca556140144373106f"
+  },
+  {
+    "Algorithm": "Camellia",
+    "Key": "2a0e3c923e30a0d1e220a57581de13aa742a75111fa375c6c870f0143f94a002",
+    "Plaintext": "81f45d31a3f66eb2ac6ca30678edfe75",
+    "Ciphertext": "01509af105e9124d3b0903af7e86cace"
+  },
+  {
+    "Algorithm": "Camellia",
+    "Key": "9901c13a8e00e065a38882ed3215871af5ea2083326e78f79bdba051b4e27253",
+    "Plaintext": "a61e7e13ee6ad6c3f3b00c938ec8bbba",
+    "Ciphertext": "dd72e70ef68f1587eabb9edefb2fa043"
+  },
+  {
+    "Algorithm": "Camellia",
+    "Key": "7f9d34d5ca84a2a6d7c12cd118b43467491ceb1a5991059c1984db5a877849d7",
+    "Plaintext": "ea641310c5cb7201fcfe2890ab8311f8",
+    "Ciphertext": "9eb625f739e77b4c2462085aafc2dbf6"
+  },
+  {
+    "Algorithm": "Camellia",
+    "Key": "158c8816053cff73c1ace84dff3867c4b35b32a79a638c3d148c4d8aaeca52d2",
+    "Plaintext": "fc7383825a095f19129651c88fd8c141",
+    "Ciphertext": "59a359cdf9bafe025e27d935b1dbf0f5"
+  },
+  {
+    "Algorithm": "Camellia",
+    "Key": "d22ee4c8e82e350fd206536eb457f84306a9a80a8f59b8d55495dde8e63cd5e2",
+    "Plaintext": "57834f0bd44636b73eacaf5b0972a9f3",
+    "Ciphertext": "94ca32a048153f58e6e21199008dcc66"
+  },
+  {
+    "Algorithm": "Serpent",
+    "Key": "00000000000000000000000000000000",
+    "Plaintext": "00000000000000000000000000000000",
+    "Ciphertext": "3620b17ae6a993d09618b8768266bae9"
+  },
+  {
+    "Algorithm": "Serpent",
+    "Key": "f2150acbb49a0e5afa014b835b2f8007",
+    "Plaintext": "8090722cd73a5a45d603832333c40d4f",
+    "Ciphertext": "ceb29f4b273f5474fe4ccd22bc4ffd3d"
+  },
+  {
+    "Algorithm": "Serpent",
+    "Key": "8e562588a36c99da834dbae7431a8f05",
+    "Plaintext": "36c7577b2ca297260bd85bc0b5d62347",
+    "Ciphertext": "2981dc10214ea37c354b0711117d7fc2"
+  },
+  {
+    "Algorithm": "Serpent",
+    "Key": "6687caa8389ff08a066894842458dcbc",
+    "Plaintext": "95e811912ac0fc2f8740b526943625c5",
+    "Ciphertext": "aac0c4fc99d551eaafe460db05e6734e"
+  },
+  {
+    "Algorithm": "Serpent",
+    "Key": "de884467c15b8f7eaab30e56976a98ca",
+    "Plaintext": "1613a831c8e5aebb387e9dda9070c50a",
+    "Ciphertext": "e54bc72bd5d28068ccae58b1ab040c14"
+  },
+  {
+    "Algorithm": "Serpent",
+    "Key": "a357a9d165f7644a40c727e63bdf89bc",
+    "Plaintext": "e0f9fbbfb162b347788d39ac4ed729fa",
+    "Ciphertext": "4b4ae91270d0205a503610ce45fcb737"
+  },
+  {
+    "Algorithm": "Serpent",
+    "Key": "66e11798a28ec59bd3b9d0e749b6d245",
+    "Plaintext": "eb3c23ca580b230d5c8241f2929855f6",
+    "Ciphertext": "1d40a43b4e01b02efda1594722b1ba1d"
+  },
+  {
+    "Algorithm": "Serpent",
+    "Key": "607f7c160e700a422636e46c0d711dd8",
+    "Plaintext": "4ab66a040e9f558f57e003f41fe88020",
+    "Ciphertext": "6b6ce8f36d236d82729d6c0a8fe915ff"
+  },
+  {
+    "Algorithm": "Serpent",
+    "Key": "9f46490cedafdbb9ddbad4fa0eb38546",
+    "Plaintext": "3588ba05f064f29a05d8e5a48f04a2d1",
+    "Ciphertext": "304541de9bcc8ebc52f38e4a3170f70f"
+  },
+  {
+    "Algorithm": "Serpent",
+    "Key": "78ce1796a32c83fb2a2fc2ddb8ca6ea4",
+    "Plaintext": "0559b317dc8c8596c4c337d859d8e5bb",
+    "Ciphertext": "4e1fc21a04c63db5a57b0b8e3b1c1ffe"
+  },
+  {
+    "Algorithm": "Serpent",
+    "Key": "9afbe286db2df8658b04b8a8a71160ba",
+    "Plaintext": "593abd403377bbc654b3d87d20861be5",
+    "Ciphertext": "3a00b9911c131b72d378ce88ce966442"
+  },
+  {
+    "Algorithm": "Serpent",
+    "Key": "d1dc152a4d94f90e8e93ca1b1124d783",
+    "Plaintext": "2fcd93033734d93ef7ed07a7ca392bf7",
+    "Ciphertext": "090ed5838d4123ee0672ee8005c579a0"
+  },
+  {
+    "Algorithm": "Serpent",
+    "Key": "000000000000000000000000000000000000000000000000",
+    "Plaintext": "00000000000000000000000000000000",
+    "Ciphertext": "a583ef976a292b406bbd5dc8256b0442"
+  },
+  {
+    "Algorithm": "Serpent",
+    "Key": "7406a32afe048da2768912fcdc31e565f13c1f8e17bfc8a3",
+    "Plaintext": "0a8b552c84b4fd51e4ac215762419772",
+    "Ciphertext": "5f8afe20c1fb5311ccbef8c9f4bba564"
+  },
+  {
+    "Algorithm": "Serpent",
+    "Key": "4d858b2c6bbb0de892efe9b10be7845f2956ce8a99639170",
+    "Plaintext": "46825d8fbd93dcb667ab0386d6808ef8",
+    "Ciphertext": "b2474e2e8c5aa15cc03f5794f736303d"
+  },
+  {
+    "Algorithm": "Serpent",
+    "Key": "8202c61ba8ac56d5c9d861db296f3722c9833775ff87f09d",
+    "Plaintext": "1f82d81e0518b2635a031509cc56f8bd",
+    "Ciphertext": "73bae2f390c77b3f7e3016b6c5c754b0"
+  },
+  {
+    "Algorithm": "Serpent",
+    "Key": "28fa9173d0f8f44f7dc283a6ce4b433d0f64162294aabd97",
+    "Plaintext": "b39bfc36fc6706c59bf109973977d4b4",
+    "Ciphertext": "be5d15aa873426c1208ac65540c549ae"
+  },
+  {
+    "Algorithm": "Serpent",
+    "Key": "32a127668d1f69b84ce44278eb7ee8438ba8bc9f67011c4e",
+    "Plaintext": "8f5b27466f6590ca068e6799fd2a037d",
+    "Ciphertext": "e0c774c6e374e1ab948979684dc34405"
+  },
+  {
+    "Algorithm": "Serpent",
+    "Key": "815a749019e427ea911276fa518d7c7e56b70cdf1276c7f4",
+    "Plaintext": "e1746d61cf1ef53ef65730283cbe14d1",
+    "Ciphertext": "8de230db2f368e0cc82a95a3fb07bca5"
+  },
+  {
+    "Algorithm": "Serpent",
+    "Key": "56ec2900d266cce00c2e6cbf180f4d16ab200fa7e533d399",
+    "Plaintext": "9baf5c5f8eb68180436b8670bc78d3ed",
+    "Ciphertext": "850df0edf747cd45f89a99213f4d2684"
+  },
+  {
+    "Algorithm": "Serpent",
+    "Key": "1f985aa4a9527a809e2f4ef290662dbc181f5155dcfb15f2",
+    "Plaintext": "705f3e3b4bc6f9503958c1dfbb8d27ce",
+    "Ciphertext": "a229ebe6b96279467ce2605fe5bc9400"
+  },
+  {
+    "Algorithm": "Serpent",
+    "Key": "175b187701a7192bbcd1346eeb6bb554de39f2fb569b3dc7",
+    "Plaintext": "ae73dfdd1e28be00d1fdcde715417aa6",
+    "Ciphertext": "3eb56f8e487d77ca43cad6652539c704"
+  },
+  {
+    "Algorithm": "Serpent",
+    "Key": "4fc35725edac7032b00da5e8be81ec36fcf034845bd04e5a",
+    "Plaintext": "de6d15f018d10364697e87ba29cc6170",
+    "Ciphertext": "c67ef11720561ec1ca1c47602ea54e3c"
+  },
+  {
+    "Algorithm": "Serpent",
+    "Key": "d01172fef58da5104c978865aecaef64d94e13bba00209d2",
+    "Plaintext": "b70d46a869655302dd01815500e4becb",
+    "Ciphertext": "d5f48bd1d6c458190f40843253ae9ebb"
+  },
+  {
+    "Algorithm": "Serpent",
+    "Key": "0000000000000000000000000000000000000000000000000000000000000000",
+    "Plaintext": "00000000000000000000000000000000",
+    "Ciphertext": "49672ba898d98df95019180445491089"
+  },
+  {
+    "Algorithm": "Serpent",
+    "Key": "8650a0fb7b2702413982069e4857a34d08c4802f12a53d989569a7cb22b400d1",
+    "Plaintext": "9741ee789279f968f9511800efe3fb74",
+    "Ciphertext": "aadcfe666000fa8af5706ed1eafd0605"
+  },
+  {
+    "Algorithm": "Serpent",
+    "Key": "0552ac7fe9c001acaeca4156792d670ecd9aeff507505b023037de0d3d94e327",
+    "Plaintext": "9773b053a934931e7ddf401dd61a9a46",
+    "Ciphertext": "179bac16c8bf2e756f65d81460b31ced"
+  },
+  {
+    "Algorithm": "Serpent",
+    "Key": "a3ba88a660c4c412d53c95a7b73b7e6b77f963c4c19d9f00bce1f752249cc7f4",
+    "Plaintext": "549a185c6e7662151c34ce0fb2901fbb",
+    "Ciphertext": "355023eabc9e8e09eec8c0e30b1324ef"
+  },
+  {
+    "Algorithm": "Serpent",
+    "Key": "e11f24f292d89c31c01a9f5f73a729688c5391e86259b48ab864de9009981f2e",
+    "Plaintext": "1581489a63b88594e9aa49c731a3ff00",
+    "Ciphertext": "46a0f96453f8409d9a20ce90145402e6"
+  },
+  {
+    "Algorithm": "Serpent",
+    "Key": "bc1f4d4c62589d5f6387f28ade60a69ec7b673c0163de69aad67a1bffc1666a3",
+    "Plaintext": "ede742551b8c38b0e0b4e0665cc2f3e7",
+    "Ciphertext": "983b0adf7f021e32c0fb60b8895912da"
+  },
+  {
+    "Algorithm": "Serpent",
+    "Key": "978d4904d1bdbb6f4a16037533f1a7a7520b04e2b0dd83de426e8c11b522e00f",
+    "Plaintext": "b1bfea5e9fef4baf10996faea976c51b",
+    "Ciphertext": "dd09dcb2a3b5052e92a9b48a083bb16c"
+  },
+  {
+    "Algorithm": "Serpent",
+    "Key": "3afd8e3d08aea87b0afece5ed8f2b80021c097597d1986056c749729007d3ecf",
+    "Plaintext": "09d6d6b0cf4db5449f0b9e5c59243b44",
+    "Ciphertext": "8d9c8fbe991cdf6950e3307b7fe5b39d"
+  },
+  {
+    "Algorithm": "Serpent",
+    "Key": "cb57ed724a9e0dd3f8a0676ec98fcc63e29f119ab611ab733803613d5f6b9488",
+    "Plaintext": "fa21d084495015e2ab4c7c8b9c2ad3e8",
+    "Ciphertext": "76abf37225d1ca70a00f20f862738a37"
+  },
+  {
+    "Algorithm": "Serpent",
+    "Key": "b550d77b480eeaeeb48395a8a3b5e217a1401ee5649f10402da4bf0865c9fd9d",
+    "Plaintext": "40cd22ac794a95f222ae0fd1f30200eb",
+    "Ciphertext": "6a5d49f5015f7724dee7fd341c05d00a"
+  },
+  {
+    "Algorithm": "Serpent",
+    "Key": "7fa244f129b32b39494104e4985a7f0fbcc2bda1293d2147b0ce09bb5cd4adff",
+    "Plaintext": "4910727a1b2ec71704f2d43b4087158a",
+    "Ciphertext": "fc3b236c41f33843ad2f75b5c136269e"
+  },
+  {
+    "Algorithm": "Serpent",
+    "Key": "f078893a0d535ec4d82cd9f1674cb514160ab62c66c7e184e9098052e837b254",
+    "Plaintext": "72c84a85dec684a8fea46a1a5e329d9e",
+    "Ciphertext": "c2cee93410308a2d7f6b3fe359edf37c"
+  }
+]
